@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Student Management App</title>
+  <link rel="stylesheet" href="student.css">
+</head>
+<body>
+  <nav>
+    <h1>Student Management System</h1>
+  </nav>
+  <section class="CRoperation">
+    <h2 id="totStu">Total student:- </h2>
+    <input type="text" class="getName"placeholder="Please Enter student's name">
+    <input type="text" class="getMarks"placeholder = "Please Enter student's marks">
+    <button class="submitBtn">Enter</button>
+  </section>
+  
+  <section class="student_data">
+    <br>
+    <h3>Student data:- </h3>
+    <table>
+      <thead>
+        <tr>
+          <th>Name</th>
+          <th>Marks</th>
+          <th>Result</th>
+        </tr>
+      </thead>
+      <tbody class="students">
+
+      </tbody>
+    </table>
+  </section>
+
+  <section class="dlt">
+    <div >
+      <h5>delete student data by name </h5>
+      <br>
+      <input type="text" class="name_dlt"placeholder="please enter a name to delete">
+    </div>
+  </section>
+  <section class="topercontainer">
+    <div >
+      <h3>Toper</h3>
+      <h4 class="toper_name"></h4>
+      <button class="toper_find">Find toper</button>
+    </div>
+  </section>
+  <footer>
+    <div class="analysis">
+      <h3 class="avgMarks">Average marks:- </h3>
+      <h3 class="passcount">Pass students count:- </h3>
+      <h3 class="Failcount">fail students count:- </h3>
+      <h3 class="result">Overall result:- </h3>
+    </div>
+  </footer>
+</body>
+<script src="student.js"></script>
+</html>

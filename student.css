@@ -1,0 +1,116 @@
+*{
+    padding:0;
+    margin:0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+nav{
+    background:linear-gradient(to right, #0044FF,#CC24FF,#FF0044);
+    padding:20px;
+    text-align: center;
+    color:white;
+}
+.CRoperation{
+    display: flex;
+    flex-direction:column;
+    align-items: center;
+    justify-content: center;
+    gap:20px;
+}
+.CRoperation h2{
+    padding:10px;
+}
+.CRoperation input{
+    height:30px;
+    padding:10px;
+    width:290px;
+}
+.CRoperation button{
+    height:30px;
+    width:100px;
+    cursor:pointer;
+}
+
+
+
+table {
+    padding:10px;
+    width:100%;
+    background-color:rgba(33, 33, 33, 0.2);
+    margin-top:10px;
+}
+.dlt{
+    margin-top:20px;
+    height:100px;
+    width:100%;
+    display: flex;
+    flex-direction: column;
+    align-items:center;
+    justify-content: center;
+}
+.dlt div{
+    height:100%;
+    display: flex;
+    flex-direction: column;
+    align-items:center;
+    justify-content: center;
+    width:89%;
+    background:linear-gradient(to right,rgb(241, 4, 241) , rgb(246, 172, 34), rgb(46, 249, 107));
+    border-radius:10px;
+    color:white;
+}
+.dlt div input{
+    height:40px;
+    padding:10px;
+    margin-top:10px;
+    border-radius:10px;
+    width:80%;
+}
+.topercontainer{
+    display: flex;
+    align-items:center;
+    flex-direction: column;
+    justify-content: center;
+    margin:20px;
+}
+.topercontainer div{
+    width:93%;
+    display: flex;
+    align-items:center;
+    flex-direction: column;
+    gap:15px;
+    color:white;
+    border-radius:10px;
+    padding:10px;
+    justify-content: center;
+    background:linear-gradient(to right ,rgb(255, 255, 38), rgb(255, 101, 127) , rgb(54, 54, 255))
+}
+.topercontainer div button{
+    height:30px ;
+    width:150px;
+}
+footer{
+    width:100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+}
+.analysis{
+    width:90%;
+    display:flex;
+    flex-direction: column;
+    padding:10px;
+    background:linear-gradient(to right ,rgb(255, 74, 105), rgb(103, 116, 255),rgb(43, 255, 53)) ;
+    border-radius:10px;
+    color:white;
+    margin-top:10px;
+    justify-content: center;
+    align-items: center;
+
+}
+@media (max-width:728px){
+    nav{
+        font-size:11px;
+    }
+}
